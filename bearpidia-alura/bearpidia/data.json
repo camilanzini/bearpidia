@@ -1,0 +1,66 @@
+[
+  {
+    "nome": "Urso-polar",
+    "nome_cientifico": "• Nome científico: Ursus maritimus",
+    "descricao": "O urso-polar, também conhecido como urso-branco, é uma espécie de mamífero carnívoro da família Ursidae encontrada no círculo polar Ártico. Ele é o maior carnívoro terrestre conhecido e também o maior urso, juntamente com o urso-de-kodiak, que tem aproximadamente o mesmo tamanho.",
+    "data_descobrimento": "• Ano de descoberta: 1774",
+    "imagem": "imgs/urso-polar.jpg",
+    "link": "https://pt.wikipedia.org/wiki/Urso-polar"
+  },
+  {
+    "nome": "Urso-pardo",
+    "nome_cientifico": "• Nome científico: Ursus arctos",
+    "descricao": "O urso-pardo é um mamífero omnívoro da família dos ursídeos. É o urso de mais ampla distribuição geográfica dentre todos os membros vivos de sua família.",
+    "data_descobrimento": "• Ano de descoberta: 1758",
+    "imagem": "imgs/urso-pardo.jpg",
+    "link": "https://pt.wikipedia.org/wiki/Urso-pardo"
+  },
+  {
+    "nome": "Urso-negro-americano",
+    "nome_cientifico": "• Nome científico: Ursus americanus",
+    "descricao": "O urso mais comum da América do Norte, adaptável a diversos habitats florestais. É menor que o urso pardo e possui pelagem geralmente preta, mas pode variar para marrom, canela ou até branco.",
+    "data_descobrimento": "• Ano de descoberta: 1780",
+    "imagem": "imgs/urso-negro-americano.jpg",
+    "link": "https://www.iucnredlist.org/species/41697/16654766"
+  },
+  {
+    "nome": "Urso-negro-asiático",
+    "nome_cientifico": "• Nome científico: Ursus thibetanus",
+    "descricao": "Também conhecido como urso-da-lua devido à mancha branca em forma de crescente no peito. É encontrado em vastas áreas da Ásia, é semi-arbóreo e conhecido por suas orelhas grandes.",
+    "data_descobrimento": "• Ano de descoberta: 1823",
+    "imagem": "imgs/urso-negro-asiatico.jpg",
+    "link": "https://www.iucnredlist.org/species/22824/166547669"
+  },
+  {
+    "nome": "Urso-malaio",
+    "nome_cientifico": "• Nome científico: Helarctos malayanus",
+    "descricao": "O menor urso do mundo, nativo do Sudeste Asiático. É também conhecido por urso-do-sol. Possui pelagem preta brilhante e uma mancha peitoral em forma de 'U' alaranjada, sendo um exímio escalador de árvores.",
+    "data_descobrimento": "• Ano de descoberta: 1821",
+    "imagem": "imgs/urso-malaio.jpg",
+    "link": "https://www.iucnredlist.org/species/9760/166519183"
+  },
+  {
+    "nome": "Urso-beiçudo",
+    "nome_cientifico": "• Nome científico: Melursus ursinus",
+    "descricao": "É também chamado de urso-preguiça. Encontrado na Índia e Sri Lanka, este urso é conhecido por sua pelagem longa e escura e lábios adaptados para sugar insetos, especialmente cupins, de seus ninhos.",
+    "data_descobrimento": "• Ano de descoberta: 1791",
+    "imagem": "imgs/urso-beicudo.jpg",
+    "link": "https://www.iucnredlist.org/species/13148/16654768"
+  },
+  {
+    "nome": "Urso-andino",
+    "nome_cientifico": "• Nome científico: Tremarctos ornatus",
+    "descricao": "Único urso nativo da América do Sul e o último urso de 'cara curta' vivo. Sua pelagem preta possui marcas claras ao redor dos olhos que parecem 'óculos', daí seu outro nome popular, Urso-de-óculos.",
+    "data_descobrimento": "• Ano de descoberta: 1840",
+    "imagem": "imgs/urso-andino.jpg",
+    "link": "https://www.iucnredlist.org/species/22814/45034088"
+  },
+  {
+    "nome": "Panda-gigante",
+    "nome_cientifico": "• Nome científico: Ailuropoda melanoleuca",
+    "descricao": "Famoso por sua dieta quase que exclusivamente de bambu, este urso é nativo da China central. Distingue-se por sua pelagem preta e branca inconfundível.",
+    "data_descobrimento": "• Ano de descoberta: 1869",
+    "imagem": "imgs/panda-gigante.jpg",
+    "link": "https://www.iucnredlist.org/species/712/115450884"
+  }
+]
